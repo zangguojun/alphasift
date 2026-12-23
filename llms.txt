@@ -10,13 +10,13 @@
 - Upstream funnel for multi-agent frameworks: narrows `5,000+` stocks to a clean Top-K shortlist with 0 LLM tokens before handing off to `daily_stock_analysis`, `TradingAgents`, or `OpenAlice`.
 
 ## Live Dashboard & Machine-Readable Endpoints
-- [Live Track-Record Dashboard](https://alphasift.zhulinsen.tech/): Daily multi-market consensus picks, T+5/T+10/T+20 excess returns vs benchmarks, and paired AI-vs-Rules comparison.
-- [Printable Post-Close Daily Report](https://alphasift.zhulinsen.tech/site/daily_report.html): CN market breadth, limit-up ladder, red-flag filings audit, and mini K-line cards.
-- [Summary JSON](https://alphasift.zhulinsen.tech/site/summary.json): Full machine-readable scorecard, paired track comparison, and latest picks.
-- [Daily Report JSON](https://alphasift.zhulinsen.tech/site/report.json): Structured post-close market digest and freshness metadata.
-- [Pattern Radar JSON](https://alphasift.zhulinsen.tech/site/patterns.json): Live walk-forward candlestick replay metrics and experimental status.
-- [Atom RSS Feed](https://alphasift.zhulinsen.tech/site/feed.xml): Daily track-record updates.
-- [SHA-256 Integrity Manifest](https://alphasift.zhulinsen.tech/site/manifest.sha256): Verifiable checksums for all published site data files.
+- [Live Track-Record Dashboard](https://zangguojun.github.io/alphasift/): Daily multi-market consensus picks, T+5/T+10/T+20 excess returns vs benchmarks, and paired AI-vs-Rules comparison.
+- [Printable Post-Close Daily Report](https://zangguojun.github.io/alphasift/site/daily_report.html): CN market breadth, limit-up ladder, red-flag filings audit, and mini K-line cards.
+- [Summary JSON](https://zangguojun.github.io/alphasift/site/summary.json): Full machine-readable scorecard, paired track comparison, and latest picks.
+- [Daily Report JSON](https://zangguojun.github.io/alphasift/site/report.json): Structured post-close market digest and freshness metadata.
+- [Pattern Radar JSON](https://zangguojun.github.io/alphasift/site/patterns.json): Live walk-forward candlestick replay metrics and experimental status.
+- [Atom RSS Feed](https://zangguojun.github.io/alphasift/site/feed.xml): Daily track-record updates.
+- [SHA-256 Integrity Manifest](https://zangguojun.github.io/alphasift/site/manifest.sha256): Verifiable checksums for all published site data files.
 
 ## Install & Connect (CLI / MCP / Agent Skill / Docker)
 - PyPI: `pip install alphasift` or zero-install `uvx alphasift mcp`
