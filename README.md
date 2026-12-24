@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-24T14:23:26+00:00 · 756 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-24T17:27:44+00:00 · 756 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -30,11 +30,11 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | cn | 缩量回踩 | 32 | 134 | +0.19% | 55% | 59 | -0.06% | 53% |
 | cn | 放量突破 [AI] | 17 | 41 | +0.13% | 41% | 0 | – | – |
 | cn | 放量突破 | 32 | 67 | -1.75% | 37% | 26 | +2.18% | 46% |
-| hk | 全球低估值 | 30 | 120 | +0.79% | 59% | 50 | +1.48% | 58% |
-| in | 全球低估值 | 29 | 115 | -0.83% | 37% | 45 | -3.42% | 13% |
-| jp | 全球低估值 | 29 | 115 | -0.18% | 44% | 45 | -1.73% | 40% |
-| kr | 全球低估值 | 30 | 120 | +1.19% | 59% | 50 | +6.49% | 74% |
-| tw | 全球低估值 | 30 | 120 | +0.44% | 52% | 50 | +1.96% | 64% |
+| hk | 全球低估值 | 30 | 130 | +0.84% | 60% | 55 | +1.56% | 60% |
+| in | 全球低估值 | 29 | 130 | -0.71% | 38% | 55 | -2.84% | 18% |
+| jp | 全球低估值 | 29 | 125 | -0.18% | 45% | 50 | -1.27% | 44% |
+| kr | 全球低估值 | 30 | 130 | +1.07% | 57% | 55 | +6.53% | 73% |
+| tw | 全球低估值 | 30 | 130 | +0.46% | 53% | 55 | +1.87% | 62% |
 | us | 全球低估值 | 30 | 124 | +0.32% | 48% | 49 | -0.32% | 51% |
 | us | US Momentum Quality | 30 | 124 | -0.33% | 50% | 50 | -0.28% | 42% |
 
@@ -57,7 +57,12 @@ Rules plus pre-model red flags use the original candidate pool. Only settled thr
 
 ## Latest session
 
-- **asia** finished 2026-12-24T14:21:54+00:00: 10/10 strategies ok
+- **asia** finished 2026-12-24T17:26:08+00:00: 0/5 strategies ok (10 skipped)
+  - hk global_value: failed All snapshot sources failed for market hk: yahoo_screener: yahoo_screener returned no data for market hk: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
+  - jp global_value: failed All snapshot sources failed for market jp: yahoo_screener: yahoo_screener returned no data for market jp: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
+  - kr global_value: failed All snapshot sources failed for market kr: yahoo_screener: yahoo_screener returned no data for market kr: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
+  - tw global_value: failed All snapshot sources failed for market tw: yahoo_screener: yahoo_screener returned no data for market tw: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
+  - in global_value: failed All snapshot sources failed for market in: yahoo_screener: yahoo_screener returned no data for market in: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
 - **us** finished 2026-12-24T02:53:57+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)

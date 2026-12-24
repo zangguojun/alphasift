@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-24",
   "pack_trade_date": "2026-12-24",
-  "expected_trade_date": "2026-12-24",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-25",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-24 < expected_trade_date=2026-12-25",
   "detail_url": "",
   "market": "cn",
-  "generated_at": "2026-12-24T14:23:18.856325+00:00",
+  "generated_at": "2026-12-24T17:27:37.443768+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -27,63 +27,63 @@
   "strategy_track_stats": {
     "balanced_alpha": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": 1.89,
-      "t5_beat_rate_pct": 58.4
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.61,
+      "t5_beat_rate_pct": 57.0
     },
     "blue_chip_income": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": -0.22,
-      "t5_beat_rate_pct": 51.2
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 0.02,
+      "t5_beat_rate_pct": 54.1
     },
     "capital_heat": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": -0.54,
-      "t5_beat_rate_pct": 47.2
+      "t5_matched": 135,
+      "t5_avg_excess_pct": -0.79,
+      "t5_beat_rate_pct": 47.4
     },
     "dual_low": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": 1.33,
-      "t5_beat_rate_pct": 65.6
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.45,
+      "t5_beat_rate_pct": 67.4
     },
     "low_volatility_quality": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": 0.87,
-      "t5_beat_rate_pct": 60.0
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.01,
+      "t5_beat_rate_pct": 62.2
     },
     "momentum_quality": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": 0.66,
-      "t5_beat_rate_pct": 56.0
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 0.74,
+      "t5_beat_rate_pct": 55.6
     },
     "oversold_reversal": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": 0.02,
-      "t5_beat_rate_pct": 48.8
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 0.06,
+      "t5_beat_rate_pct": 48.9
     },
     "quality_value": {
       "track": "rules",
-      "t5_matched": 125,
-      "t5_avg_excess_pct": 1.25,
-      "t5_beat_rate_pct": 58.4
+      "t5_matched": 135,
+      "t5_avg_excess_pct": 1.4,
+      "t5_beat_rate_pct": 60.7
     },
     "shrink_pullback": {
       "track": "rules",
-      "t5_matched": 124,
-      "t5_avg_excess_pct": 0.13,
-      "t5_beat_rate_pct": 54.0
+      "t5_matched": 134,
+      "t5_avg_excess_pct": 0.19,
+      "t5_beat_rate_pct": 55.2
     },
     "volume_breakout": {
       "track": "rules",
-      "t5_matched": 61,
-      "t5_avg_excess_pct": -1.85,
-      "t5_beat_rate_pct": 37.7
+      "t5_matched": 67,
+      "t5_avg_excess_pct": -1.75,
+      "t5_beat_rate_pct": 37.3
     }
   },
   "market_regime": {
@@ -10093,44 +10093,44 @@
   "market_news": {
     "items": [
       {
-        "title": "Anthropic旗下非营利机构据悉正制定AI安全事件处理框架",
-        "summary": "Anthropic旗下非营利机构据悉正制定AI安全事件处理框架。",
-        "published_at": "12-24 22:09",
-        "source": "东方财富7x24",
-        "category": "板块产业"
-      },
-      {
-        "title": "美股加密货币相关股票盘前走高",
-        "summary": "【美股加密货币相关股票盘前走高】比特币上涨3.5%，美股加密货币相关股票盘前走高。ProShares比特币策略ETF上涨3.1%，iShares比特币信托上涨3.1%。Coinbase Global上涨3.5%，Strategy上涨4.2%，Robinhood上涨4.2%。",
-        "published_at": "12-24 21:36",
+        "title": "纳斯达克中国金龙指数涨幅超3%",
+        "summary": "【纳斯达克中国金龙指数涨幅超3%】纳斯达克中国金龙指数扩大涨幅超3%，热门中概股普涨，亿航涨超14%，禾赛科技涨超6%，富途涨超3%，理想汽车、哔哩哔哩涨超2%，百度、网易、小鹏集团涨超1%。",
+        "published_at": "12-25 00:59",
         "source": "东方财富7x24",
         "category": "海外市场"
       },
       {
-        "title": "东湖高新：两指数基金新进前十大流通股东榜单",
-        "summary": "【东湖高新：两指数基金新进前十大流通股东榜单】东湖高新(600133)12月24日公告显示，截至12月18日，公司前十大流通股东新进了两指数基金。其中，南方中证1000交易型开放式指数基金持股1204.07万股，广发中证1000交易型开放式指数基金持股287.26万股，分列第四…",
-        "published_at": "12-24 21:35",
+        "title": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务",
+        "summary": "SpaceX称计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
+        "published_at": "12-25 00:55",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "TCL中环：到2031年前后国内12英寸硅片需求占比有望提升至40%左右",
-        "summary": "【TCL中环：到2031年前后国内12英寸硅片需求占比有望提升至40%左右】12月24日，TCL中环在投资者关系活动中表示，未来几年全球12英寸硅片需求将保持较快增长，中国市场的需求增速有望高于全球平均水平，市场占比将进一步提升。根据机构预测，2026年全球12英寸硅片月需求量…",
-        "published_at": "12-24 21:02",
+        "title": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里",
+        "summary": "马斯克称Cybercab的燃油经济性可能达到每加仑等效200英里。",
+        "published_at": "12-25 00:36",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "华发股份：完成向控股股东110亿元永续债权融资",
-        "summary": "【华发股份：完成向控股股东110亿元永续债权融资】华发股份(600325.SH)公告称，公司与控股股东华发集团签署《永续债权投资协议》，将110亿元存量直接借款转换为永续债权，转换日为12月24日。本次融资已获股东会及国资监管单位批准，有利于优化资产负债结构，改善财务状况。",
-        "published_at": "12-24 20:53",
+        "title": "莫德纳与Recordati宣布丙酸血症mRNA疗法研究取得积极进展",
+        "summary": "【莫德纳与Recordati宣布丙酸血症mRNA疗法研究取得积极进展】莫德纳与Recordati宣布，双方合作开发的mRNA-3927治疗丙酸血症（Propionic Acidemia）的关键性临床研究取得积极结果。研究显示，该疗法总体耐受性良好，极少出现导致治疗受限的副作用。…",
+        "published_at": "12-25 00:11",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "软通动力无锡壹号词元工厂揭牌 加快构建全国词元生产网络",
-        "summary": "【软通动力无锡壹号词元工厂揭牌 加快构建全国词元生产网络】据软通动力消息，12月24日，软通动力无锡壹号词元工厂在无锡锡山软通华方基地揭牌。活动期间，软通动力与中国联通无锡市分公司、中国移动无锡分公司、中国电信无锡分公司、江苏有线无锡分公司、苏州国科综合数据中心有限公司、天音通…",
-        "published_at": "12-24 20:48",
+        "title": "一致魔芋：690,064股限售股将于12月29日解禁",
+        "summary": "【一致魔芋：690,064股限售股将于12月29日解禁】一致魔芋公告，本次股权激励计划限制性股票解除限售数量总额为690,064股，占公司总股本0.6697%，可交易时间为2026年12月29日。",
+        "published_at": "12-24 23:57",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
+      },
+      {
+        "title": "菊乐股份：2293.26万股限售股将于12月29日解禁",
+        "summary": "【菊乐股份：2293.26万股限售股将于12月29日解禁】菊乐股份公告，本次股票解除限售数量总额为22,932,621股，占公司总股本21.63%，可交易时间为2026年12月29日。",
+        "published_at": "12-24 23:57",
         "source": "东方财富7x24",
         "category": "市场要闻"
       }
@@ -10192,7 +10192,9 @@
     },
     "errors": []
   },
-  "degradation": [],
+  "degradation": [
+    "Stale pack: pack_trade_date=2026-12-24 < expected_trade_date=2026-12-25"
+  ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
     "Market regime stage is reporting and slice metadata only; never adjusts strategy weights.",
@@ -10459,20 +10461,20 @@
   "ai_brief": {
     "mode": "llm",
     "model": "gpt-4o-mini",
-    "headline": "市场震荡，资金流向分化，低波个股表现相对稳健",
-    "regime_interpretation": "今日A股市场维持震荡格局，整体上涨比例为52.81%。市场情绪偏中性，成交量较为平稳，资金流入主要集中在低波动性和稳健价值的个股。尽管部分行业如交通运输出现资金流出，但整体市场仍显示出一定的活跃度，尤其是在低波质量策略下的个股表现较为突出。",
-    "consensus_and_ai_edge": "跨策略共识显示，低波质量和稳健价值策略的个股如东航物流和海信视像受到市场青睐，分别具备良好的流动性和稳定的基本面。行业集中度方面，汽车和银行行业的个股表现较为集中，显示出市场对这些行业的关注度。AI策略在资金流向和风险控制方面表现出一定的优势，尤其是在低波质量和资本热度策略中。",
+    "headline": "市场震荡，低波稳健个股表现突出",
+    "regime_interpretation": "今日A股市场维持震荡格局，整体涨幅较小，涨跌比为52.81%。市场情绪偏向谨慎，资金流出交通运输等板块。尽管整体表现平淡，但个别低波动个股如东航物流和海信视像表现相对稳健，显示出市场对稳健价值的青睐。",
+    "consensus_and_ai_edge": "在跨策略共识中，东航物流和海信视像被多项策略选中，显示出其在低波动和稳健价值方面的优势。汽车、银行和电源设备等行业集中度较高，反映出市场对这些行业的关注。AI策略在资金流入和基本面稳健性方面表现良好，适合当前市场环境。",
     "risk_warnings": [
-      "部分个股存在诉讼风险，如创世纪，需关注相关公告。",
-      "大族激光面临质押冻结风险，可能影响股东信心。"
+      "大族激光面临质押冻结风险，需关注后续公告。",
+      "创世纪存在诉讼风险，可能影响股价波动。"
     ],
     "watch_points": [
-      "次日关注市场成交量变化，尤其是低波个股的资金流入情况。",
-      "观察行业集中度变化，特别是汽车和银行板块的表现。"
+      "次日关注市场情绪变化及资金流向。",
+      "观察低波动个股的表现及相关公告。"
     ],
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": null
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-24)**\n> 盘面 **震荡**｜上涨 52.8% · 中位 +0.15%｜涨跌停 63/13（封板 71.6%）｜最高 3板 · 昨涨停 +1.58% · 成交 12,058亿\n**⚠️ 公告排雷预警（20检/2中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n- 300083 创世纪 [12-17·诉讼风险]: 关于全资子公司涉及诉讼的进展公告\n**策略与 [AI]**：规则 10 组(50只) / [AI] 10 组(50只)，AI调仓 +5/-5（当前候选池整体表现良好，适合价值与成长策略。）\n**多策略共识(2)**：601156 东航物流(2策略)、600060 海信视像(2策略)\n**[AI] 简评**：市场震荡，资金流向分化，低波个股表现相对稳健\n**形态雷达**：双底突破(27只·观察期·联合OOS+0.43%：蔚蓝锂芯、百普赛斯)；仙人指路确认(4只·观察期·联合OOS+0.36%：宇信科技、伊之密)；20日线低波缩量回踩(44只·观察期·逆风：中国船舶、五粮液)\n**盘后要闻**：Anthropic旗下非营利机构据悉正制定AI安全事件处理框架\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 568
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-24)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-24 落后于目标交易日 2026-12-25，仅供参考\n> 盘面 **震荡**｜上涨 52.8% · 中位 +0.15%｜涨跌停 63/13（封板 71.6%）｜最高 3板 · 昨涨停 +1.58% · 成交 12,058亿\n**⚠️ 公告排雷预警（20检/2中）**\n- 002008 大族激光 [12-17·质押冻结]: 关于控股股东部分股份解除质押及质押的公告\n- 300083 创世纪 [12-17·诉讼风险]: 关于全资子公司涉及诉讼的进展公告\n**策略与 [AI]**：规则 10 组(50只) / [AI] 10 组(50只)，AI调仓 +5/-5（当前候选池整体表现良好，适合价值与成长策略。）\n**多策略共识(2)**：601156 东航物流(2策略)、600060 海信视像(2策略)\n**[AI] 简评**：市场震荡，低波稳健个股表现突出\n**形态雷达**：双底突破(27只·观察期·联合OOS+0.43%：蔚蓝锂芯、百普赛斯)；仙人指路确认(4只·观察期·联合OOS+0.36%：宇信科技、伊之密)；20日线低波缩量回踩(44只·观察期·逆风：中国船舶、五粮液)\n**盘后要闻**：纳斯达克中国金龙指数涨幅超3%\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 601
 }
