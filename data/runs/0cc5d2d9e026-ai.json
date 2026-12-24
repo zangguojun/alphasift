@@ -1,0 +1,807 @@
+{
+  "strategy": "oversold_reversal",
+  "market": "cn",
+  "strategy_version": "1.1",
+  "strategy_category": "reversal",
+  "snapshot_count": 5574,
+  "after_filter_count": 131,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "000807",
+      "name": "云铝股份",
+      "final_score": 88.5793,
+      "screen_score": 82.36542003816794,
+      "llm_score": 82.4,
+      "ranking_reason": "成交额高且流动性强，适合修复反弹。",
+      "risk_summary": "需关注行业整体表现及市场情绪。",
+      "price": 19.56,
+      "change_pct": -2.4,
+      "amount": 1066981799.43,
+      "total_mv": 67833246842.0,
+      "turnover_rate": 1.57,
+      "volume_ratio": 2.02,
+      "pe_ratio": 5.11249973,
+      "pb_ratio": 1.61145394,
+      "industry": "基本金属",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 78.7662,
+        "liquidity": 91.6031,
+        "momentum": 48.7,
+        "reversal": 85.7,
+        "activity": 80.5713,
+        "stability": 70.8,
+        "size": 93.1298,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.9,
+      "llm_sector": "基本金属",
+      "llm_theme": "行业修复",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:基本金属",
+        "theme:行业修复",
+        "style_fit:适合价值投资与反弹策略。"
+      ],
+      "llm_catalysts": [
+        "行业资金流入",
+        "回购增持"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "云铝股份在基本金属行业中具备较强的价值和流动性。",
+      "llm_style_fit": "适合价值投资与反弹策略。",
+      "llm_watch_items": [
+        "行业动态",
+        "资金流向"
+      ],
+      "llm_invalidators": [
+        "行业持续下行"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、controlled_reversal"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 6.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "value_quality",
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "000155",
+      "name": "川能动力",
+      "final_score": 82.3275,
+      "screen_score": 79.34589099236642,
+      "llm_score": 79.3,
+      "ranking_reason": "流动性尚可，适合反弹。",
+      "risk_summary": "公告中存在潜在的竞标风险。",
+      "price": 8.4,
+      "change_pct": -2.44,
+      "amount": 603682615.27,
+      "total_mv": 15507814073.0,
+      "turnover_rate": 3.85,
+      "volume_ratio": 1.68,
+      "pe_ratio": 21.23152111,
+      "pb_ratio": 1.46648923,
+      "industry": "电力",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 68.5468,
+        "liquidity": 81.6794,
+        "momentum": 48.57,
+        "reversal": 86.22,
+        "activity": 84.202,
+        "stability": 70.68,
+        "size": 73.2824,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.6,
+      "llm_sector": "电力",
+      "llm_theme": "行业修复",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:电力",
+        "theme:行业修复",
+        "style_fit:适合价值投资与反弹策略。"
+      ],
+      "llm_catalysts": [
+        "行业回暖",
+        "市场情绪改善"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "川能动力在电力行业中具备一定的价值吸引力。",
+      "llm_style_fit": "适合价值投资与反弹策略。",
+      "llm_watch_items": [
+        "行业动态",
+        "资金流向"
+      ],
+      "llm_invalidators": [
+        "行业持续下行"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "300741",
+      "name": "华宝股份",
+      "final_score": 78.599,
+      "screen_score": 76.99841416030534,
+      "llm_score": 76.0,
+      "ranking_reason": "流动性尚可，适合反弹。",
+      "risk_summary": "公告中存在潜在的市场风险。",
+      "price": 22.93,
+      "change_pct": -3.33,
+      "amount": 476601731.09,
+      "total_mv": 14122128400.0,
+      "turnover_rate": 3.36,
+      "volume_ratio": 0.74,
+      "pe_ratio": 73.85218654,
+      "pb_ratio": 2.06221843,
+      "industry": "食品",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 38.3998,
+        "liquidity": 73.2824,
+        "momentum": 45.6775,
+        "reversal": 97.79,
+        "activity": 82.4268,
+        "stability": 68.01,
+        "size": 67.1756,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.35,
+      "llm_sector": "食品",
+      "llm_theme": "行业修复",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:食品",
+        "theme:行业修复",
+        "style_fit:适合价值投资与反弹策略。"
+      ],
+      "llm_catalysts": [
+        "行业回暖",
+        "市场情绪改善"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "华宝股份在食品行业中具备一定的价值吸引力。",
+      "llm_style_fit": "适合价值投资与反弹策略。",
+      "llm_watch_items": [
+        "行业动态",
+        "资金流向"
+      ],
+      "llm_invalidators": [
+        "行业持续下行"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [
+        "low_llm_confidence"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: low_llm_confidence"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "low_llm_confidence"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "002580",
+      "name": "圣阳股份",
+      "final_score": 76.8782,
+      "screen_score": 76.3636136259542,
+      "llm_score": 76.4,
+      "ranking_reason": "流动性尚可，适合反弹。",
+      "risk_summary": "公告中存在潜在的市场风险。",
+      "price": 14.97,
+      "change_pct": -3.73,
+      "amount": 546319693.06,
+      "total_mv": 6794418825.0,
+      "turnover_rate": 8.02,
+      "volume_ratio": 1.18,
+      "pe_ratio": 41.4007335,
+      "pb_ratio": 2.74933201,
+      "industry": "电源设备",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 36.5544,
+        "liquidity": 79.3893,
+        "momentum": 44.3775,
+        "reversal": 97.01,
+        "activity": 67.6472,
+        "stability": 66.81,
+        "size": 32.8244,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.3,
+      "llm_sector": "电源设备",
+      "llm_theme": "行业修复",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:电源设备",
+        "theme:行业修复",
+        "style_fit:适合价值投资与反弹策略。"
+      ],
+      "llm_catalysts": [
+        "行业回暖",
+        "市场情绪改善"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "圣阳股份在电源设备领域具备一定的价值吸引力。",
+      "llm_style_fit": "适合价值投资与反弹策略。",
+      "llm_watch_items": [
+        "行业动态",
+        "资金流向"
+      ],
+      "llm_invalidators": [
+        "行业持续下行"
+      ],
+      "risk_score": 12.5,
+      "risk_level": "low",
+      "risk_penalty": 1.5,
+      "risk_flags": [
+        "low_llm_confidence"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: low_llm_confidence"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "low_llm_confidence"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "002432",
+      "name": "九安医疗",
+      "final_score": 74.0949,
+      "screen_score": 76.19150814885496,
+      "llm_score": 76.2,
+      "ranking_reason": "流动性尚可，适合反弹。",
+      "risk_summary": "公告中存在潜在的市场风险。",
+      "price": 69.1,
+      "change_pct": -1.07,
+      "amount": 3821581367.23,
+      "total_mv": 32218494827.0,
+      "turnover_rate": 12.16,
+      "volume_ratio": 0.89,
+      "pe_ratio": 5.47650201,
+      "pb_ratio": 1.2652791,
+      "industry": "医疗器械",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 85.4342,
+        "liquidity": 100.0,
+        "momentum": 53.0225,
+        "reversal": 68.41,
+        "activity": 51.0674,
+        "stability": 70.47,
+        "size": 83.2061,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.2,
+      "llm_sector": "医疗器械",
+      "llm_theme": "行业修复",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:医疗器械",
+        "theme:行业修复",
+        "style_fit:适合价值投资与反弹策略。"
+      ],
+      "llm_catalysts": [
+        "行业回暖",
+        "市场情绪改善"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "九安医疗在医疗器械领域具备一定的价值吸引力。",
+      "llm_style_fit": "适合价值投资与反弹策略。",
+      "llm_watch_items": [
+        "行业动态",
+        "资金流向"
+      ],
+      "llm_invalidators": [
+        "行业持续下行"
+      ],
+      "risk_score": 37.5,
+      "risk_level": "medium",
+      "risk_penalty": 4.5,
+      "risk_flags": [
+        "high_turnover",
+        "low_llm_confidence"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality；风险: low_llm_confidence"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.4
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "low_llm_confidence"
+          ],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "0cc5d2d9e026-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "当前候选池整体表现不佳，但流动性较好。",
+  "llm_selection_logic": "关注下跌幅度、流动性和潜在催化因素。",
+  "llm_portfolio_risk": "可能面临行业整体下行风险。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: 601600 fund_flow: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。 | fund_flow: provider cooldown active (skipped 13 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=14/14"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=周期资源: penalized=9, codes=601600:基本金属(-4.5),000933:基本金属(-9.0),000657:稀有金属(-13.5),600549:稀有金属(-13.5),002532:基本金属(-13.5),+4 more",
+    "Portfolio concentration bucket=公用事业: penalized=1, codes=000690:电力(-4.5)",
+    "Portfolio hard cap bucket=周期资源: max=1, deferred=601600,000933,000657,600549,002532,600259,600392,002379,600988",
+    "Portfolio hard cap bucket=公用事业: max=1, deferred=000690"
+  ],
+  "saved_path": "track/data/runs/0cc5d2d9e026-ai.json",
+  "created_at": "2026-12-24T14:19:42.261737+00:00",
+  "portfolio_topic_exposure": {
+    "公用事业": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "000155"
+      ],
+      "overconcentrated": false
+    },
+    "医药": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "002432"
+      ],
+      "overconcentrated": false
+    },
+    "周期资源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "000807"
+      ],
+      "overconcentrated": false
+    },
+    "消费": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "300741"
+      ],
+      "overconcentrated": false
+    },
+    "电源设备": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "002580"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [],
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 15,
+    "context_count": 15,
+    "flagged_codes": [],
+    "rules_codes": [
+      "000807",
+      "000690",
+      "300741",
+      "002580",
+      "002432"
+    ],
+    "picks": [
+      {
+        "code": "000807",
+        "name": "云铝股份",
+        "price": 19.56,
+        "screen_score": 82.36542003816794,
+        "final_score": 82.3654,
+        "rank": 1
+      },
+      {
+        "code": "000690",
+        "name": "宝新能源",
+        "price": 5.35,
+        "screen_score": 79.96453145038168,
+        "final_score": 79.9645,
+        "rank": 2
+      },
+      {
+        "code": "300741",
+        "name": "华宝股份",
+        "price": 22.93,
+        "screen_score": 76.99841416030534,
+        "final_score": 76.9984,
+        "rank": 3
+      },
+      {
+        "code": "002580",
+        "name": "圣阳股份",
+        "price": 14.97,
+        "screen_score": 76.3636136259542,
+        "final_score": 76.3636,
+        "rank": 4
+      },
+      {
+        "code": "002432",
+        "name": "九安医疗",
+        "price": 69.1,
+        "screen_score": 76.19150814885496,
+        "final_score": 73.1915,
+        "rank": 5
+      }
+    ]
+  }
+}
