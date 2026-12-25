@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-24T17:27:44+00:00 · 756 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-25T02:44:31+00:00 · 758 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -35,8 +35,8 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | jp | 全球低估值 | 29 | 125 | -0.18% | 45% | 50 | -1.27% | 44% |
 | kr | 全球低估值 | 30 | 130 | +1.07% | 57% | 55 | +6.53% | 73% |
 | tw | 全球低估值 | 30 | 130 | +0.46% | 53% | 55 | +1.87% | 62% |
-| us | 全球低估值 | 30 | 124 | +0.32% | 48% | 49 | -0.32% | 51% |
-| us | US Momentum Quality | 30 | 124 | -0.33% | 50% | 50 | -0.28% | 42% |
+| us | 全球低估值 | 31 | 124 | +0.32% | 48% | 49 | -0.32% | 51% |
+| us | US Momentum Quality | 31 | 124 | -0.33% | 50% | 50 | -0.28% | 42% |
 
 ## Same-day risk control (CN, T+5)
 
@@ -63,6 +63,6 @@ Rules plus pre-model red flags use the original candidate pool. Only settled thr
   - kr global_value: failed All snapshot sources failed for market kr: yahoo_screener: yahoo_screener returned no data for market kr: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
   - tw global_value: failed All snapshot sources failed for market tw: yahoo_screener: yahoo_screener returned no data for market tw: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
   - in global_value: failed All snapshot sources failed for market in: yahoo_screener: yahoo_screener returned no data for market in: Basic Materials: HTTP Error 401: ; Communication Services: HTTP Error 401: ; Consumer Cyclical: HTTP Error 401:
-- **us** finished 2026-12-24T02:53:57+00:00: 2/2 strategies ok
+- **us** finished 2026-12-25T02:44:24+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
