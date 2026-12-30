@@ -1,0 +1,855 @@
+{
+  "strategy": "quality_value",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "value",
+  "snapshot_count": 5577,
+  "after_filter_count": 59,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "600426",
+      "name": "华鲁恒升",
+      "final_score": 78.4099,
+      "screen_score": 76.31646672067798,
+      "llm_score": 76.3,
+      "ranking_reason": "行业地位稳固，PE合理且有增长预期。",
+      "risk_summary": "公告异常，需关注后续资金流动情况。",
+      "price": 19.21,
+      "change_pct": 2.02,
+      "amount": 451053417.0,
+      "total_mv": 52826405318.0,
+      "turnover_rate": 0.86,
+      "volume_ratio": 1.1,
+      "pe_ratio": 12.84463094,
+      "pb_ratio": 1.47742632,
+      "industry": "化肥农药",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 0.2387,
+      "signal_score": 72.0835,
+      "ma_bullish": false,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": 0.9989,
+      "range_20d_pct": 13.3451,
+      "volume_ratio_20d": 1.0026,
+      "body_pct": 1.6402,
+      "pullback_to_ma20_pct": 4.7866,
+      "consolidation_days_20d": 20,
+      "volatility_20d_pct": 32.2527,
+      "max_drawdown_20d_pct": -4.6435,
+      "atr_20_pct": 2.746,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 83.2394,
+        "liquidity": 83.0508,
+        "momentum": 69.5725,
+        "reversal": 26.58,
+        "activity": 80.3598,
+        "stability": 74.59,
+        "size": 94.9153,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.8,
+      "llm_sector": "化肥农药",
+      "llm_theme": "产能扩张",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "sector:化肥农药",
+        "theme:产能扩张",
+        "style_fit:适合价值投资者关注。"
+      ],
+      "llm_catalysts": [
+        "新项目投建"
+      ],
+      "llm_risks": [
+        "公告异常"
+      ],
+      "llm_thesis": "华鲁恒升拟20.25亿元投建新项目，前景看好。",
+      "llm_style_fit": "适合价值投资者关注。",
+      "llm_watch_items": [
+        "项目进展",
+        "资金流动"
+      ],
+      "llm_invalidators": [
+        "市场需求变化"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "公告异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality；风险: 公告异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.3
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "公告异常"
+          ],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "600060",
+      "name": "海信视像",
+      "final_score": 75.877,
+      "screen_score": 75.56170912711866,
+      "llm_score": 75.6,
+      "ranking_reason": "行业表现良好，且PE合理，适合长期持有。",
+      "risk_summary": "公告异常，需关注市场竞争加剧。",
+      "price": 30.84,
+      "change_pct": -0.58,
+      "amount": 363355484.0,
+      "total_mv": 40245344313.0,
+      "turnover_rate": 0.9,
+      "volume_ratio": 1.01,
+      "pe_ratio": 15.07597092,
+      "pb_ratio": 1.81075611,
+      "industry": "视听器材",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 12.3497,
+      "signal_score": 90.3224,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": -1.6268,
+      "range_20d_pct": 19.1562,
+      "volume_ratio_20d": 0.9246,
+      "body_pct": 0.0974,
+      "pullback_to_ma20_pct": 3.9697,
+      "consolidation_days_20d": 16,
+      "volatility_20d_pct": 28.413,
+      "max_drawdown_20d_pct": -5.1718,
+      "atr_20_pct": 3.3804,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 70.6081,
+        "liquidity": 71.1864,
+        "momentum": 74.5471,
+        "reversal": 68.54,
+        "activity": 80.0954,
+        "stability": 81.0987,
+        "size": 88.1356,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.7,
+      "llm_sector": "视听器材",
+      "llm_theme": "市场需求",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "sector:视听器材",
+        "theme:市场需求",
+        "style_fit:适合稳健型投资者。"
+      ],
+      "llm_catalysts": [
+        "市场需求回暖"
+      ],
+      "llm_risks": [
+        "公告异常"
+      ],
+      "llm_thesis": "海信视像在市场中保持竞争力，业绩稳定。",
+      "llm_style_fit": "适合稳健型投资者。",
+      "llm_watch_items": [
+        "市场份额变化"
+      ],
+      "llm_invalidators": [
+        "竞争对手崛起"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "公告异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 公告异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.5
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "公告异常"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "600801",
+      "name": "华新建材",
+      "final_score": 74.8,
+      "screen_score": 75.2000822620339,
+      "llm_score": 75.2,
+      "ranking_reason": "行业表现稳定，且有潜在资产增值机会。",
+      "risk_summary": "公告异常，需关注收购协议的具体条款。",
+      "price": 29.44,
+      "change_pct": 0.65,
+      "amount": 356043708.0,
+      "total_mv": 61205631907.0,
+      "turnover_rate": 0.9,
+      "volume_ratio": 1.17,
+      "pe_ratio": 16.65094199,
+      "pb_ratio": 1.78290145,
+      "industry": "水泥",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 26.1774,
+      "signal_score": 89.1621,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": -1.208,
+      "range_20d_pct": 20.8216,
+      "volume_ratio_20d": 1.3162,
+      "body_pct": 0.6496,
+      "pullback_to_ma20_pct": 7.152,
+      "consolidation_days_20d": 11,
+      "volatility_20d_pct": 26.9046,
+      "max_drawdown_20d_pct": -1.858,
+      "atr_20_pct": 3.2286,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 69.7097,
+        "liquidity": 69.4915,
+        "momentum": 79.3626,
+        "reversal": 38.55,
+        "activity": 80.8214,
+        "stability": 80.7495,
+        "size": 96.6102,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.75,
+      "llm_sector": "水泥",
+      "llm_theme": "资产收购",
+      "llm_tags": [
+        "价值",
+        "事件",
+        "sector:水泥",
+        "theme:资产收购",
+        "style_fit:适合寻求稳定收益的投资者。"
+      ],
+      "llm_catalysts": [
+        "收购协议修订"
+      ],
+      "llm_risks": [
+        "公告异常"
+      ],
+      "llm_thesis": "拟修订收购协议，可能提升公司资产质量。",
+      "llm_style_fit": "适合寻求稳定收益的投资者。",
+      "llm_watch_items": [
+        "收购进展"
+      ],
+      "llm_invalidators": [
+        "收购失败"
+      ],
+      "risk_score": 22.5,
+      "risk_level": "low",
+      "risk_penalty": 2.7,
+      "risk_flags": [
+        "rsi_overbought",
+        "公告异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 公告异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.3
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "公告异常"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "002048",
+      "name": "宁波华翔",
+      "final_score": 74.7728,
+      "screen_score": 75.05473170576273,
+      "llm_score": 75.1,
+      "ranking_reason": "成交额高且有业绩预增预期。",
+      "risk_summary": "公告异常，需关注市场情绪变化。",
+      "price": 20.78,
+      "change_pct": -2.49,
+      "amount": 1274002313.77,
+      "total_mv": 16877543471.0,
+      "turnover_rate": 8.6,
+      "volume_ratio": 1.92,
+      "pe_ratio": 13.31490862,
+      "pb_ratio": 1.41444907,
+      "industry": "汽车",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 17.6005,
+      "signal_score": 92.1602,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": -5.0274,
+      "range_20d_pct": 28.0281,
+      "volume_ratio_20d": 1.7603,
+      "body_pct": -2.6698,
+      "pullback_to_ma20_pct": 6.5668,
+      "consolidation_days_20d": 3,
+      "volatility_20d_pct": 69.3095,
+      "max_drawdown_20d_pct": -8.6321,
+      "atr_20_pct": 6.2007,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 83.7097,
+        "liquidity": 96.6102,
+        "momentum": 73.4132,
+        "reversal": 93.37,
+        "activity": 63.3055,
+        "stability": 63.0485,
+        "size": 38.9831,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.65,
+      "llm_sector": "汽车",
+      "llm_theme": "业绩回暖",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "sector:汽车",
+        "theme:业绩回暖",
+        "style_fit:适合关注成长股的投资者。"
+      ],
+      "llm_catalysts": [
+        "业绩预增"
+      ],
+      "llm_risks": [
+        "公告异常"
+      ],
+      "llm_thesis": "宁波华翔在汽车行业中具备良好增长潜力。",
+      "llm_style_fit": "适合关注成长股的投资者。",
+      "llm_watch_items": [
+        "业绩发布"
+      ],
+      "llm_invalidators": [
+        "市场需求下滑"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "公告异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 公告异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 0.9
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "公告异常"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "600428",
+      "name": "中远海特",
+      "final_score": 73.7191,
+      "screen_score": 74.93180429525424,
+      "llm_score": 74.9,
+      "ranking_reason": "行业回暖迹象明显，PE合理。",
+      "risk_summary": "公告异常，需关注资金流动情况。",
+      "price": 13.87,
+      "change_pct": 1.84,
+      "amount": 448399438.0,
+      "total_mv": 38058175879.0,
+      "turnover_rate": 1.19,
+      "volume_ratio": 0.79,
+      "pe_ratio": 12.40517839,
+      "pb_ratio": 2.09849572,
+      "industry": "港口航运",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 29.5051,
+      "signal_score": 90.3268,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": -0.7158,
+      "range_20d_pct": 25.7426,
+      "volume_ratio_20d": 0.9727,
+      "body_pct": 1.3889,
+      "pullback_to_ma20_pct": 10.8624,
+      "consolidation_days_20d": 7,
+      "volatility_20d_pct": 32.1749,
+      "max_drawdown_20d_pct": -3.1979,
+      "atr_20_pct": 3.3742,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 68.4343,
+        "liquidity": 81.3559,
+        "momentum": 82.1749,
+        "reversal": 16.36,
+        "activity": 80.1411,
+        "stability": 77.3192,
+        "size": 86.4407,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.65,
+      "llm_sector": "港口航运",
+      "llm_theme": "行业复苏",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "sector:港口航运",
+        "theme:行业复苏",
+        "style_fit:适合关注行业复苏的投资者。"
+      ],
+      "llm_catalysts": [
+        "航运市场复苏"
+      ],
+      "llm_risks": [
+        "公告异常"
+      ],
+      "llm_thesis": "中远海特在航运市场中具备一定优势。",
+      "llm_style_fit": "适合关注行业复苏的投资者。",
+      "llm_watch_items": [
+        "航运需求变化"
+      ],
+      "llm_invalidators": [
+        "市场需求下滑"
+      ],
+      "risk_score": 22.5,
+      "risk_level": "low",
+      "risk_penalty": 2.7,
+      "risk_flags": [
+        "rsi_overbought",
+        "公告异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 公告异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.5
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "公告异常"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "10383e394bcc-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "当前候选池整体表现较好，适合价值投资策略。",
+  "llm_selection_logic": "主要基于估值合理性、成交额及行业地位进行排序。",
+  "llm_portfolio_risk": "可能存在行业集中风险，尤其是汽车和港口航运。",
+  "llm_coverage": 0.6,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: 600256 announcement: Expecting value: line 1 column 1 (char 0) | 600426 announcement: Expecting value: line 1 column 1 (char 0) | 600060 announcement: cached error (retry deferred) | 600801 announcement: cached error (retry deferred) | 600801 fund_flow: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。 | +12 more",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=0/0"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": true,
+  "daily_enrich_count": 264,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=化肥农药: penalized=1, codes=000902:化肥农药(-4.5)",
+    "Portfolio concentration bucket=汽车: penalized=2, codes=000951:汽车(-4.5),600933:汽车(-9.0)",
+    "Portfolio concentration bucket=基建航运: penalized=2, codes=603565:港口航运(-4.5),000088:港口航运(-9.0)",
+    "Portfolio hard cap bucket=化肥农药: max=1, deferred=000902",
+    "Portfolio hard cap bucket=汽车: max=1, deferred=000951,600933",
+    "Portfolio hard cap bucket=基建航运: max=1, deferred=603565,000088"
+  ],
+  "saved_path": "track/data/runs/10383e394bcc-ai.json",
+  "created_at": "2026-12-30T18:01:53.112375+00:00",
+  "portfolio_topic_exposure": {
+    "化肥农药": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600426"
+      ],
+      "overconcentrated": false
+    },
+    "基建航运": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600428"
+      ],
+      "overconcentrated": false
+    },
+    "水泥": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600801"
+      ],
+      "overconcentrated": false
+    },
+    "汽车": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "002048"
+      ],
+      "overconcentrated": false
+    },
+    "视听器材": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600060"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [
+    {
+      "code": "601156",
+      "name": "东航物流",
+      "bucket": "航空机场",
+      "sector": "航空机场",
+      "final_score": 70.9086
+    },
+    {
+      "code": "000729",
+      "name": "燕京啤酒",
+      "bucket": "饮料",
+      "sector": "饮料",
+      "final_score": 68.6016
+    },
+    {
+      "code": "603298",
+      "name": "杭叉集团",
+      "bucket": "专用设备",
+      "sector": "专用设备",
+      "final_score": 68.3026
+    },
+    {
+      "code": "600320",
+      "name": "振华重工",
+      "bucket": "通用设备",
+      "sector": "通用设备",
+      "final_score": 66.8897
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "bucket": "周期资源",
+      "sector": "煤炭",
+      "final_score": 56.8216
+    }
+  ],
+  "daily_source_counts": {
+    "pack": 264
+  },
+  "daily_quality_flag_counts": {},
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 15,
+    "context_count": 15,
+    "flagged_codes": [],
+    "rules_codes": [
+      "600256",
+      "600426",
+      "600060",
+      "002048",
+      "600801"
+    ],
+    "picks": [
+      {
+        "code": "600256",
+        "name": "广汇能源",
+        "price": 8.02,
+        "screen_score": 77.8693595098305,
+        "final_score": 76.3694,
+        "rank": 1
+      },
+      {
+        "code": "600426",
+        "name": "华鲁恒升",
+        "price": 19.21,
+        "screen_score": 76.31646672067798,
+        "final_score": 76.3165,
+        "rank": 2
+      },
+      {
+        "code": "600060",
+        "name": "海信视像",
+        "price": 30.84,
+        "screen_score": 75.56170912711866,
+        "final_score": 75.5617,
+        "rank": 3
+      },
+      {
+        "code": "002048",
+        "name": "宁波华翔",
+        "price": 20.78,
+        "screen_score": 75.05473170576273,
+        "final_score": 75.0547,
+        "rank": 4
+      },
+      {
+        "code": "600801",
+        "name": "华新建材",
+        "price": 29.44,
+        "screen_score": 75.2000822620339,
+        "final_score": 73.7001,
+        "rank": 5
+      }
+    ]
+  }
+}
