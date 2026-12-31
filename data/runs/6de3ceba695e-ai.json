@@ -1,0 +1,775 @@
+{
+  "strategy": "blue_chip_income",
+  "market": "cn",
+  "strategy_version": "1.1",
+  "strategy_category": "income",
+  "snapshot_count": 5581,
+  "after_filter_count": 83,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "601166",
+      "name": "兴业银行",
+      "final_score": 87.6847,
+      "screen_score": 82.17442192771084,
+      "llm_score": 82.2,
+      "ranking_reason": "资金流入稳定，且PE和PB均具吸引力。",
+      "risk_summary": "资金流冷却，需关注后续资金动向。",
+      "price": 20.21,
+      "change_pct": -1.99,
+      "amount": 2154187775.0,
+      "total_mv": 427701494880.0,
+      "turnover_rate": 0.5,
+      "volume_ratio": 1.36,
+      "pe_ratio": 5.69683784,
+      "pb_ratio": 0.50262829,
+      "industry": "银行",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 82.6883,
+        "liquidity": 96.3855,
+        "momentum": 50.0325,
+        "reversal": 86.87,
+        "activity": 81.7653,
+        "stability": 72.03,
+        "size": 93.9759,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.8,
+      "llm_sector": "银行",
+      "llm_theme": "稳定收益",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "sector:银行",
+        "theme:稳定收益",
+        "style_fit:适合价值投资策略"
+      ],
+      "llm_catalysts": [
+        "分红政策",
+        "业绩增长"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "兴业银行具备良好的估值和流动性，适合长期持有。",
+      "llm_style_fit": "适合价值投资策略",
+      "llm_watch_items": [
+        "后续资金流向",
+        "业绩公告"
+      ],
+      "llm_invalidators": [],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、controlled_reversal"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 5.5
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "value_quality",
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "000001",
+      "name": "平安银行",
+      "final_score": 81.3273,
+      "screen_score": 79.84550147590362,
+      "llm_score": 79.8,
+      "ranking_reason": "资金流入稳定，且PE和PB均具吸引力。",
+      "risk_summary": "资金流冷却，需关注后续资金动向。",
+      "price": 12.14,
+      "change_pct": -1.46,
+      "amount": 1712285189.93,
+      "total_mv": 235587846924.0,
+      "turnover_rate": 0.72,
+      "volume_ratio": 1.35,
+      "pe_ratio": 5.41830375,
+      "pb_ratio": 0.49420464,
+      "industry": "银行",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 83.6611,
+        "liquidity": 85.5422,
+        "momentum": 51.755,
+        "reversal": 79.98,
+        "activity": 82.6026,
+        "stability": 73.62,
+        "size": 85.5422,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.75,
+      "llm_sector": "银行",
+      "llm_theme": "稳定收益",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "sector:银行",
+        "theme:稳定收益",
+        "style_fit:适合价值投资策略"
+      ],
+      "llm_catalysts": [
+        "分红政策",
+        "业绩增长"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "平安银行在估值和流动性上表现良好，适合长期投资。",
+      "llm_style_fit": "适合价值投资策略",
+      "llm_watch_items": [
+        "后续资金流向",
+        "业绩公告"
+      ],
+      "llm_invalidators": [],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [
+        "portfolio_sector_concentration:金融"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 4.0,
+      "portfolio_flags": [
+        "portfolio_sector_concentration:金融",
+        "portfolio_sector_cap:金融"
+      ],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、controlled_reversal"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 5.5
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "value_quality",
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "601668",
+      "name": "中国建筑",
+      "final_score": 79.2947,
+      "screen_score": 75.79116713855423,
+      "llm_score": 75.8,
+      "ranking_reason": "获得重大项目显示出公司业务增长潜力。",
+      "risk_summary": "市场波动可能影响项目进展。",
+      "price": 4.92,
+      "change_pct": 0.41,
+      "amount": 1115982034.0,
+      "total_mv": 203296320984.0,
+      "turnover_rate": 0.55,
+      "volume_ratio": 1.13,
+      "pe_ratio": 6.86972405,
+      "pb_ratio": 0.40612673,
+      "industry": "建筑施工",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 78.3961,
+        "liquidity": 73.494,
+        "momentum": 57.8325,
+        "reversal": 55.67,
+        "activity": 82.9889,
+        "stability": 76.77,
+        "size": 79.5181,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.5,
+      "llm_sector": "建筑施工",
+      "llm_theme": "项目增量",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "sector:建筑施工",
+        "theme:项目增量",
+        "style_fit:适合价值投资策略"
+      ],
+      "llm_catalysts": [
+        "重大项目",
+        "业绩增长"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "中国建筑近期获得多个重大项目，前景看好。",
+      "llm_style_fit": "适合价值投资策略",
+      "llm_watch_items": [
+        "后续项目进展",
+        "业绩公告"
+      ],
+      "llm_invalidators": [],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.5
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "600036",
+      "name": "招商银行",
+      "final_score": 72.093,
+      "screen_score": 79.08837162650603,
+      "llm_score": 79.1,
+      "ranking_reason": "分红派息实施公告显示股东回报稳定。",
+      "risk_summary": "资金流冷却，需关注后续资金动向。",
+      "price": 44.85,
+      "change_pct": -0.97,
+      "amount": 3891672004.0,
+      "total_mv": 1131110075205.0,
+      "turnover_rate": 0.42,
+      "volume_ratio": 1.02,
+      "pe_ratio": 7.39843723,
+      "pb_ratio": 0.95694835,
+      "industry": "银行",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 66.8027,
+        "liquidity": 100.0,
+        "momentum": 53.3475,
+        "reversal": 73.61,
+        "activity": 82.294,
+        "stability": 75.09,
+        "size": 97.5904,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.7,
+      "llm_sector": "银行",
+      "llm_theme": "稳定收益",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "sector:银行",
+        "theme:稳定收益",
+        "style_fit:适合价值投资策略"
+      ],
+      "llm_catalysts": [
+        "分红政策",
+        "业绩增长"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "招商银行的分红政策和流动性良好，适合稳健投资。",
+      "llm_style_fit": "适合价值投资策略",
+      "llm_watch_items": [
+        "后续资金流向",
+        "业绩公告"
+      ],
+      "llm_invalidators": [],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [
+        "portfolio_sector_concentration:金融"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 8.0,
+      "portfolio_flags": [
+        "portfolio_sector_concentration:金融",
+        "portfolio_sector_cap:金融"
+      ],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "601919",
+      "name": "中远海控",
+      "final_score": 69.3033,
+      "screen_score": 72.30551503012047,
+      "llm_score": 72.3,
+      "ranking_reason": "子公司签订大额合同，前景看好。",
+      "risk_summary": "行业波动可能影响业绩。",
+      "price": 19.13,
+      "change_pct": -0.73,
+      "amount": 1376346336.0,
+      "total_mv": 291126551262.0,
+      "turnover_rate": 0.57,
+      "volume_ratio": 1.05,
+      "pe_ratio": 8.45131364,
+      "pb_ratio": 1.20103717,
+      "industry": "港口航运",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 56.628,
+        "liquidity": 83.1325,
+        "momentum": 54.1275,
+        "reversal": 70.49,
+        "activity": 82.9701,
+        "stability": 75.81,
+        "size": 90.3614,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.5,
+      "llm_sector": "港口航运",
+      "llm_theme": "订单增长",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "sector:港口航运",
+        "theme:订单增长",
+        "style_fit:适合价值投资策略"
+      ],
+      "llm_catalysts": [
+        "订单增长",
+        "业绩增长"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "中远海控的订单增长显示出业务扩展潜力。",
+      "llm_style_fit": "适合价值投资策略",
+      "llm_watch_items": [
+        "后续订单进展",
+        "业绩公告"
+      ],
+      "llm_invalidators": [],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [
+        "portfolio_sector_concentration:基建航运"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 4.0,
+      "portfolio_flags": [
+        "portfolio_sector_concentration:基建航运",
+        "portfolio_sector_cap:基建航运"
+      ],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "6de3ceba695e-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "当前候选池整体表现疲软，市场情绪偏向谨慎。",
+  "llm_selection_logic": "优先考虑大市值、稳定现金流和分红能力的银行股。",
+  "llm_portfolio_risk": "可能面临行业整体波动风险，尤其是银行板块。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: fund_flow: provider cooldown active (skipped 15 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=15/15"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=金融: penalized=12, codes=000001:银行(-4.0),600036:银行(-8.0),601939:银行(-12.0),601328:银行(-12.0),601169:银行(-12.0),+7 more",
+    "Portfolio concentration bucket=基建航运: penalized=1, codes=601919:港口航运(-4.0)",
+    "Portfolio hard cap bucket=金融: max=1, deferred=000001,600036,601939,601328,601169,600919,601318,601211,600016,002142,601818,601601",
+    "Portfolio hard cap bucket=基建航运: max=1, deferred=601919"
+  ],
+  "saved_path": "track/data/runs/6de3ceba695e-ai.json",
+  "created_at": "2026-12-31T18:05:33.320619+00:00",
+  "portfolio_topic_exposure": {
+    "金融": {
+      "count": 3,
+      "share_pct": 60.0,
+      "codes": [
+        "601166",
+        "000001",
+        "600036"
+      ],
+      "overconcentrated": true
+    },
+    "基建航运": {
+      "count": 2,
+      "share_pct": 40.0,
+      "codes": [
+        "601668",
+        "601919"
+      ],
+      "overconcentrated": true
+    }
+  },
+  "overconcentrated_topics": [
+    "金融",
+    "基建航运"
+  ],
+  "replacement_candidates": [],
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 15,
+    "context_count": 15,
+    "flagged_codes": [],
+    "rules_codes": [
+      "601166",
+      "601668",
+      "000001",
+      "600036",
+      "601919"
+    ],
+    "picks": [
+      {
+        "code": "601166",
+        "name": "兴业银行",
+        "price": 20.21,
+        "screen_score": 82.17442192771084,
+        "final_score": 82.1744,
+        "rank": 1
+      },
+      {
+        "code": "601668",
+        "name": "中国建筑",
+        "price": 4.92,
+        "screen_score": 75.79116713855423,
+        "final_score": 75.7912,
+        "rank": 2
+      },
+      {
+        "code": "000001",
+        "name": "平安银行",
+        "price": 12.14,
+        "screen_score": 79.84550147590362,
+        "final_score": 75.8455,
+        "rank": 3
+      },
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "price": 44.85,
+        "screen_score": 79.08837162650603,
+        "final_score": 71.0884,
+        "rank": 4
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "price": 19.13,
+        "screen_score": 72.30551503012047,
+        "final_score": 68.3055,
+        "rank": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "strategy": "oversold_reversal",
+  "market": "cn",
+  "strategy_version": "1.1",
+  "strategy_category": "reversal",
+  "snapshot_count": 5581,
+  "after_filter_count": 79,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "601169",
+      "name": "北京银行",
+      "final_score": 86.6984,
+      "screen_score": 82.83059879746837,
+      "llm_score": 82.0,
+      "ranking_reason": "资金流入持续，且市值较低，PE合理。",
+      "risk_summary": "资金流异常，需关注后续资金动向。",
+      "price": 6.14,
+      "change_pct": -2.07,
+      "amount": 1817022361.0,
+      "total_mv": 129817923430.0,
+      "turnover_rate": 1.39,
+      "volume_ratio": 1.58,
+      "pe_ratio": 6.07448989,
+      "pb_ratio": 0.44585996,
+      "industry": "银行",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 86.9731,
+        "liquidity": 94.9367,
+        "momentum": 49.7725,
+        "reversal": 81.41,
+        "activity": 81.7383,
+        "stability": 71.79,
+        "size": 97.4684,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.9,
+      "llm_sector": "银行",
+      "llm_theme": "价值投资",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:银行",
+        "theme:价值投资",
+        "style_fit:适合价值投资者，关注基本面。"
+      ],
+      "llm_catalysts": [
+        "资金流入",
+        "行业复苏"
+      ],
+      "llm_risks": [
+        "资金流异常"
+      ],
+      "llm_thesis": "北京银行基本面稳健，流动性良好。",
+      "llm_style_fit": "适合价值投资者，关注基本面。",
+      "llm_watch_items": [
+        "后续资金流向",
+        "业绩公告"
+      ],
+      "llm_invalidators": [
+        "股东减持",
+        "业绩大幅下滑"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "资金流异常"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、controlled_reversal；风险: 资金流异常"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 5.4
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "资金流异常"
+          ],
+          "tags": [
+            "value_quality",
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "688353",
+      "name": "华盛锂电",
+      "final_score": 83.0949,
+      "screen_score": 79.49145268987344,
+      "llm_score": 79.0,
+      "ranking_reason": "回购公告提升市场信心，流动性良好。",
+      "risk_summary": "行业波动风险，需关注市场需求变化。",
+      "price": 62.25,
+      "change_pct": -3.61,
+      "amount": 597012665.0,
+      "total_mv": 9928875000.0,
+      "turnover_rate": 5.95,
+      "volume_ratio": 1.85,
+      "pe_ratio": 17.17935791,
+      "pb_ratio": 2.52969779,
+      "industry": "化学制品",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 46.8434,
+        "liquidity": 81.0127,
+        "momentum": 44.7675,
+        "reversal": 98.57,
+        "activity": 75.8706,
+        "stability": 67.17,
+        "size": 49.3671,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.8,
+      "llm_sector": "化学制品",
+      "llm_theme": "成长潜力",
+      "llm_tags": [
+        "趋势",
+        "事件",
+        "sector:化学制品",
+        "theme:成长潜力",
+        "style_fit:适合成长型投资者，关注行业动态。"
+      ],
+      "llm_catalysts": [
+        "回购增持",
+        "行业需求回暖"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "华盛锂电回购增持，显示管理层信心。",
+      "llm_style_fit": "适合成长型投资者，关注行业动态。",
+      "llm_watch_items": [
+        "市场需求变化",
+        "业绩公告"
+      ],
+      "llm_invalidators": [
+        "行业需求下降",
+        "竞争加剧"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.8
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "002101",
+      "name": "广东鸿图",
+      "final_score": 79.1069,
+      "screen_score": 77.5115407278481,
+      "llm_score": 77.0,
+      "ranking_reason": "行业前景向好，流动性尚可。",
+      "risk_summary": "管理层变动可能影响稳定性。",
+      "price": 8.54,
+      "change_pct": -4.15,
+      "amount": 628675550.54,
+      "total_mv": 5660508514.0,
+      "turnover_rate": 11.18,
+      "volume_ratio": 1.05,
+      "pe_ratio": 26.57376676,
+      "pb_ratio": 0.71933361,
+      "industry": "汽车",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 61.7168,
+        "liquidity": 83.5443,
+        "momentum": 42.72,
+        "reversal": 91.55,
+        "activity": 55.6814,
+        "stability": 63.19,
+        "size": 31.6456,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.75,
+      "llm_sector": "汽车",
+      "llm_theme": "转型升级",
+      "llm_tags": [
+        "价值",
+        "趋势",
+        "sector:汽车",
+        "theme:转型升级",
+        "style_fit:适合关注行业转型的投资者。"
+      ],
+      "llm_catalysts": [
+        "行业政策支持",
+        "新产品发布"
+      ],
+      "llm_risks": [
+        "管理层变动"
+      ],
+      "llm_thesis": "广东鸿图在汽车行业转型中具潜力。",
+      "llm_style_fit": "适合关注行业转型的投资者。",
+      "llm_watch_items": [
+        "新产品反馈",
+        "行业政策"
+      ],
+      "llm_invalidators": [
+        "业绩大幅下滑",
+        "市场竞争加剧"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "管理层变动"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: 管理层变动"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "管理层变动"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "603345",
+      "name": "安井食品",
+      "final_score": 78.3863,
+      "screen_score": 75.64385227848103,
+      "llm_score": 75.0,
+      "ranking_reason": "流动性尚可，行业前景向好。",
+      "risk_summary": "市场竞争加剧需关注。",
+      "price": 89.5,
+      "change_pct": -2.07,
+      "amount": 736173864.0,
+      "total_mv": 29829359414.0,
+      "turnover_rate": 2.82,
+      "volume_ratio": 2.2,
+      "pe_ratio": 19.22431146,
+      "pb_ratio": 1.91480117,
+      "industry": "食品",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 51.0807,
+        "liquidity": 86.0759,
+        "momentum": 49.7725,
+        "reversal": 81.41,
+        "activity": 84.2545,
+        "stability": 71.79,
+        "size": 82.2785,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.5,
+      "llm_sector": "食品",
+      "llm_theme": "消费升级",
+      "llm_tags": [
+        "趋势",
+        "流动性",
+        "sector:食品",
+        "theme:消费升级",
+        "style_fit:适合关注消费升级的投资者。"
+      ],
+      "llm_catalysts": [
+        "消费回暖",
+        "新产品发布"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "安井食品受益于消费回暖。",
+      "llm_style_fit": "适合关注消费升级的投资者。",
+      "llm_watch_items": [
+        "市场反馈",
+        "新品销售"
+      ],
+      "llm_invalidators": [
+        "业绩大幅下滑",
+        "市场竞争加剧"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "000975",
+      "name": "山金国际",
+      "final_score": 76.1492,
+      "screen_score": 74.24871829113926,
+      "llm_score": 74.0,
+      "ranking_reason": "流动性尚可，行业前景向好。",
+      "risk_summary": "市场波动风险需关注。",
+      "price": 24.56,
+      "change_pct": -2.19,
+      "amount": 991366160.2,
+      "total_mv": 68093273828.0,
+      "turnover_rate": 1.6,
+      "volume_ratio": 1.62,
+      "pe_ratio": 18.33693087,
+      "pb_ratio": 4.08381244,
+      "industry": "贵金属",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 33.875,
+        "liquidity": 91.1392,
+        "momentum": 49.3825,
+        "reversal": 82.97,
+        "activity": 82.4943,
+        "stability": 71.43,
+        "size": 96.2025,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.35,
+      "llm_sector": "贵金属",
+      "llm_theme": "避险资产",
+      "llm_tags": [
+        "防守",
+        "流动性",
+        "sector:贵金属",
+        "theme:避险资产",
+        "style_fit:适合关注避险资产的投资者。"
+      ],
+      "llm_catalysts": [
+        "贵金属价格上涨",
+        "市场需求回升"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "山金国际受益于贵金属价格波动。",
+      "llm_style_fit": "适合关注避险资产的投资者。",
+      "llm_watch_items": [
+        "贵金属价格",
+        "市场动态"
+      ],
+      "llm_invalidators": [
+        "价格大幅下跌",
+        "市场需求下降"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [
+        "low_llm_confidence"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: controlled_reversal；风险: low_llm_confidence"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "low_llm_confidence"
+          ],
+          "tags": [
+            "controlled_reversal"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "controlled_reversal"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "d6132fcfec23-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "当前候选池整体下跌，流动性尚可，适合价值投资策略。",
+  "llm_selection_logic": "关注基本面稳定性、流动性支持与潜在催化事件。",
+  "llm_portfolio_risk": "集中于银行股，可能面临行业系统性风险。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: 601169 fund_flow: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。 | fund_flow: provider cooldown active (skipped 14 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=15/15"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=金融: penalized=6, codes=601939:银行(-4.5),600901:银行(-9.0),002966:银行(-13.5),002807:银行(-13.5),600908:银行(-13.5),+1 more",
+    "Portfolio concentration bucket=消费: penalized=1, codes=300741:食品(-4.5)",
+    "Portfolio hard cap bucket=金融: max=1, deferred=601939,600901,002966,002807,600908,603323",
+    "Portfolio hard cap bucket=消费: max=1, deferred=300741"
+  ],
+  "saved_path": "track/data/runs/d6132fcfec23-ai.json",
+  "created_at": "2026-12-31T18:09:38.247673+00:00",
+  "portfolio_topic_exposure": {
+    "化学制品": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "688353"
+      ],
+      "overconcentrated": false
+    },
+    "周期资源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "000975"
+      ],
+      "overconcentrated": false
+    },
+    "汽车": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "002101"
+      ],
+      "overconcentrated": false
+    },
+    "消费": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "603345"
+      ],
+      "overconcentrated": false
+    },
+    "金融": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "601169"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [
+    {
+      "code": "002645",
+      "name": "华宏科技",
+      "bucket": "公用事业",
+      "sector": "环保",
+      "final_score": 72.1296
+    },
+    {
+      "code": "002709",
+      "name": "天赐材料",
+      "bucket": "金属非金属新材料",
+      "sector": "金属非金属新材料",
+      "final_score": 71.9602
+    },
+    {
+      "code": "688257",
+      "name": "新锐股份",
+      "bucket": "金属制品",
+      "sector": "金属制品",
+      "final_score": 71.8751
+    }
+  ],
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 15,
+    "context_count": 15,
+    "flagged_codes": [],
+    "rules_codes": [
+      "601169",
+      "688353",
+      "002101",
+      "603345",
+      "000975"
+    ],
+    "picks": [
+      {
+        "code": "601169",
+        "name": "北京银行",
+        "price": 6.14,
+        "screen_score": 82.83059879746837,
+        "final_score": 82.8306,
+        "rank": 1
+      },
+      {
+        "code": "688353",
+        "name": "华盛锂电",
+        "price": 62.25,
+        "screen_score": 79.49145268987344,
+        "final_score": 79.4915,
+        "rank": 2
+      },
+      {
+        "code": "002101",
+        "name": "广东鸿图",
+        "price": 8.54,
+        "screen_score": 77.5115407278481,
+        "final_score": 77.5115,
+        "rank": 3
+      },
+      {
+        "code": "603345",
+        "name": "安井食品",
+        "price": 89.5,
+        "screen_score": 75.64385227848103,
+        "final_score": 75.6439,
+        "rank": 4
+      },
+      {
+        "code": "000975",
+        "name": "山金国际",
+        "price": 24.56,
+        "screen_score": 74.24871829113926,
+        "final_score": 74.2487,
+        "rank": 5
+      }
+    ]
+  }
+}
